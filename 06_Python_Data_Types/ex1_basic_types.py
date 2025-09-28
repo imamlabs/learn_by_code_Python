@@ -1,0 +1,17 @@
+x = 5                # int  # menetapkan nilai ke variabel 'x'
+y = 3.14             # float  # menetapkan nilai ke variabel 'y'
+z = 1j               # complex  # menetapkan nilai ke variabel 'z'
+s = "hello"          # str  # menetapkan nilai ke variabel 's'
+b = True             # bool  # menetapkan nilai ke variabel 'b'
+l = [1,2,3]          # list  # menetapkan nilai ke variabel 'l'
+t = (1,2,3)          # tuple  # menetapkan nilai ke variabel 't'
+r = range(6)         # range  # menetapkan nilai ke variabel 'r'
+d = {"a":1, "b":2}   # dict  # menetapkan nilai ke variabel 'd'
+st = {"apple","banana"} # set  # menetapkan nilai ke variabel 'st'
+fs = frozenset({"a","b"}) # frozenset  # menetapkan nilai ke variabel 'fs'
+by = b"bytes"        # bytes  # menetapkan nilai ke variabel 'by'
+ba = bytearray(4)    # bytearray  # menetapkan nilai ke variabel 'ba'
+mv = memoryview(b"abcd") # memoryview  # menetapkan nilai ke variabel 'mv'
+n = None             # NoneType  # menetapkan nilai ke variabel 'n'
+for v in [x,y,z,s,b,l,t,r,d,st,fs,by,ba,mv,n]:  # perulangan for: iterasi setiap elemen/angka
+    print(type(v))  # mencetak teks/nilai ke konsol
